@@ -1,0 +1,5 @@
+# QA
+
+Chromium browser harness: standalone HTML injected into an about:blank page because direct file/HTTP navigation is blocked by administrator policy. Browser storage was shimmed for the test. The harness exercised 22 locale/page combinations at 360, 768, 1024, 1440 and 1920px (110 combinations), 41 catalog items, government audience filter, text search, program dialog, registration simulation, calendar navigation, six-question path quiz, IDP, cross-language result restoration using test storage, five-question leadership placement, ten-question productivity radar, initiative filter, FAQ and mobile navigation. No horizontal overflow or JavaScript errors reported. Test exit status: 0.
+
+Node syntax checks passed for public/render.js and public/site.js. Generator produced 22 route HTML documents. npm install failed with EAI_AGAIN, so Next build, TypeScript, ESLint, Vercel deployment, Lighthouse, formal WCAG audit and real-origin storage were not verified. Screenshots inspected for Arabic/English desktop and Arabic mobile.

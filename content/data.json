@@ -1,0 +1,1688 @@
+{
+  "nav": [
+    [
+      "الرئيسية",
+      "Home"
+    ],
+    [
+      "من نحن",
+      "About Us"
+    ],
+    [
+      "خدماتنا",
+      "Our Services"
+    ],
+    [
+      "برامجنا التدريبية",
+      "Training Programs"
+    ],
+    [
+      "أكاديمية إعداد القيادات",
+      "Leadership Academy"
+    ],
+    [
+      "التطوير الشخصي",
+      "Personal Transformation"
+    ],
+    [
+      "مبادراتنا ومشاريعنا",
+      "Initiatives & Projects"
+    ],
+    [
+      "المؤسس وخبراؤنا",
+      "Founder & Experts"
+    ],
+    [
+      "شركاؤنا وقصص النجاح",
+      "Partners & Success Stories"
+    ],
+    [
+      "مركز المعرفة والإعلام",
+      "Knowledge & Media Center"
+    ],
+    [
+      "تواصل معنا",
+      "Contact Us"
+    ]
+  ],
+  "slugs": [
+    "",
+    "about",
+    "services",
+    "programs",
+    "academy",
+    "personal",
+    "initiatives",
+    "founder",
+    "partners",
+    "knowledge",
+    "contact"
+  ],
+  "tag": [
+    "من الإمكانات إلى الإنجازات",
+    "From Potential to Performance"
+  ],
+  "brand": [
+    "نقطة تحول للأفراد والمؤسسات",
+    "Turning Point for Individuals & Institutions"
+  ],
+  "eyebrow": [
+    "خبرة وطنية • رؤية عالمية • أثر مستدام",
+    "National expertise • Global vision • Sustainable impact"
+  ],
+  "intro": [
+    [
+      "لكل إنسان نقطة تحول، ولكل مؤسسة فرصة للارتقاء، ولكل قيادة قدرة على صناعة المستقبل.",
+      "Every person has a turning point, every institution an opportunity to progress, and every leader the ability to shape the future."
+    ],
+    [
+      "حلول تدريبية واستشارية وتطويرية متكاملة، تنطلق من واقع احتياجاتكم وتصنع مسارات جديدة نحو التميز والإنجاز.",
+      "Integrated training, consulting and development solutions, grounded in your real needs and creating new pathways to excellence and achievement."
+    ]
+  ],
+  "about": [
+    [
+      "نقطة تحول للأفراد والمؤسسات، بيت خبرة قطري متخصص في تقديم الحلول التدريبية والاستشارية والتطويرية، يسعى إلى تمكين الأفراد والقيادات والمؤسسات من اكتشاف إمكاناتهم، وتطوير قدراتهم، وتحويل طموحاتهم إلى إنجازات ملموسة ومستدامة.",
+      "Turning Point for Individuals & Institutions is a Qatari center of expertise specializing in training, consulting and development solutions, helping individuals, leaders and institutions discover their potential, develop capabilities and turn ambitions into tangible, sustainable achievements."
+    ],
+    [
+      "ننطلق من إيماننا بأن التحول الحقيقي لا يبدأ بتقديم المعرفة فحسب، بل بتوظيفها في تطوير السلوك، وتحسين الأداء، ورفع الإنتاجية، وصناعة النتائج.",
+      "We believe genuine transformation begins not simply with knowledge, but with applying it to improve behavior, performance, productivity and results."
+    ],
+    [
+      "ونستند في منهجيتنا إلى مزيج من الخبرات الوطنية والتجارب القيادية والتنفيذية والمنهجيات العلمية والممارسات المهنية، بما يتيح تصميم حلول تتناسب مع خصوصية كل فرد ومؤسسة.",
+      "Our approach combines national expertise, leadership and executive experience, scientific methodologies and professional practice to design solutions suited to each individual and institution."
+    ],
+    [
+      "نسعى إلى بناء جسور بين المعرفة والتطبيق، وبين التخطيط والتنفيذ، وبين الإمكانات والإنجازات، لنكون شريكًا استراتيجيًا في رحلات التحول والتطوير.",
+      "We bridge knowledge and application, planning and execution, and potential and performance as a strategic partner in transformation and development."
+    ]
+  ],
+  "vision": [
+    "أن يكون نقطة تحول بيت خبرة قطريًا رائدًا ومرجعًا إقليميًا ودوليًا في تطوير الأفراد والقيادات والمؤسسات، وصناعة التحولات المستدامة القابلة للقياس.",
+    "To become a leading Qatari center of expertise and an internationally recognized reference for individual, leadership and institutional transformation with measurable, sustainable outcomes."
+  ],
+  "mission": [
+    "تمكين الأفراد والمؤسسات من تحقيق إمكاناتهم عبر حلول تدريبية واستشارية وتطويرية مبتكرة، ترتكز على الخبرات العملية والمنهجيات العلمية والتخطيط الفعّال وقياس الأثر المستدام.",
+    "To help individuals and institutions realize their potential through innovative training, consulting and development solutions grounded in practical experience, scientific methodologies, effective planning and sustainable impact."
+  ],
+  "values": [
+    [
+      [
+        "التميز",
+        "Excellence"
+      ],
+      [
+        "السعي المستمر نحو أعلى معايير الجودة والأداء.",
+        "Pursue the highest standards of quality and performance."
+      ]
+    ],
+    [
+      [
+        "المصداقية",
+        "Credibility"
+      ],
+      [
+        "الشفافية والالتزام والمسؤولية المهنية.",
+        "Transparency, commitment and professional responsibility."
+      ]
+    ],
+    [
+      [
+        "الابتكار",
+        "Innovation"
+      ],
+      [
+        "ابتكار حلول تستجيب لتحديات الحاضر والمستقبل.",
+        "Create solutions for present and future challenges."
+      ]
+    ],
+    [
+      [
+        "التكامل",
+        "Integration"
+      ],
+      [
+        "تعزيز التعاون وتكامل الخبرات والجهود.",
+        "Promote collaboration and integrated expertise."
+      ]
+    ],
+    [
+      [
+        "الإنتاجية",
+        "Productivity"
+      ],
+      [
+        "تحويل الموارد والإمكانات إلى نتائج ملموسة.",
+        "Turn resources and potential into tangible results."
+      ]
+    ],
+    [
+      [
+        "المسؤولية",
+        "Accountability"
+      ],
+      [
+        "الالتزام تجاه عملائنا ومجتمعنا.",
+        "Commitment to our clients and community."
+      ]
+    ],
+    [
+      [
+        "الأثر المستدام",
+        "Sustainable Impact"
+      ],
+      [
+        "صناعة نتائج تتجاوز حدود البرامج التدريبية.",
+        "Create results beyond the training room."
+      ]
+    ],
+    [
+      [
+        "التعلم المستمر",
+        "Continuous Learning"
+      ],
+      [
+        "ترسيخ ثقافة التطوير والنمو مدى الحياة.",
+        "Foster lifelong development and growth."
+      ]
+    ]
+  ],
+  "philosophy": [
+    [
+      "نؤمن بأن لكل فرد إمكانات تستحق الاكتشاف، ولكل مؤسسة قدرات قابلة للتطوير، ولكل تحدٍّ فرصة للتحول.",
+      "Every individual has potential worth discovering, every institution capabilities worth developing, and every challenge an opportunity to transform."
+    ],
+    [
+      "لذلك، لا ننظر إلى التدريب باعتباره نشاطًا مؤقتًا، وإنما باعتباره استثمارًا استراتيجيًا في الإنسان والمؤسسة والمستقبل.",
+      "Training is not a temporary activity, but a strategic investment in people, institutions and the future."
+    ]
+  ],
+  "why": [
+    [
+      "خبرات وطنية وقيادية وتنفيذية متراكمة.",
+      "Accumulated national, leadership and executive expertise."
+    ],
+    [
+      "حلول مصممة وفق الاحتياجات الفعلية للعملاء.",
+      "Solutions designed around actual client needs."
+    ],
+    [
+      "الجمع بين التدريب والاستشارات والتطوير.",
+      "Training, consulting and development combined."
+    ],
+    [
+      "توظيف التجارب الواقعية ودراسات الحالة.",
+      "Real-world experience and case studies."
+    ],
+    [
+      "التركيز على النتائج وقياس الأثر.",
+      "Focus on outcomes and impact measurement."
+    ],
+    [
+      "تطوير حلول تستجيب لمتطلبات المستقبل.",
+      "Solutions for future requirements."
+    ],
+    [
+      "فهم خصوصية البيئة المؤسسية القطرية والخليجية.",
+      "Understanding of the Qatari and Gulf institutional context."
+    ]
+  ],
+  "sectors": [
+    [
+      [
+        "التدريب الحكومي والتميز المؤسسي",
+        "Government training & institutional excellence"
+      ],
+      [
+        "تطوير الكفاءات الحكومية، وإعداد القيادات، ورفع الإنتاجية، وتعزيز التكامل المؤسسي، وتحسين جودة الخدمات الحكومية بما ينسجم مع التوجهات الوطنية لدولة قطر.",
+        "Develop government capabilities, leaders, productivity, institutional integration and public services in line with Qatar’s national directions."
+      ]
+    ],
+    [
+      [
+        "تدريب القطاع الخاص",
+        "Corporate training"
+      ],
+      [
+        "حلول تدريبية متخصصة تستهدف تطوير الأداء التشغيلي، وتعزيز التنافسية، وتنمية المواهب، وتحسين الإنتاجية والربحية.",
+        "Specialized training for operational performance, competitiveness, talent, productivity and profitability."
+      ]
+    ],
+    [
+      [
+        "الاستشارات والتطوير المؤسسي",
+        "Consulting & organizational development"
+      ],
+      [
+        "مساعدة المؤسسات على تطوير استراتيجياتها وهياكلها التنظيمية وإجراءاتها التشغيلية، وبناء مؤشرات الأداء، وتحقيق التميز المؤسسي.",
+        "Help institutions develop strategies, organizational structures, processes, performance indicators and excellence."
+      ]
+    ],
+    [
+      [
+        "التدريب العام",
+        "Public training"
+      ],
+      [
+        "برامج تدريبية مفتوحة للجمهور في المجالات الإدارية والمهنية والقيادية والشخصية، تستجيب لمتطلبات سوق العمل والتعلم المستمر.",
+        "Open programs in administrative, professional, leadership and personal skills, responding to labor market and lifelong learning needs."
+      ]
+    ],
+    [
+      [
+        "التطوير الشخصي والمهني",
+        "Personal & professional development"
+      ],
+      [
+        "مساعدة الأفراد على اكتشاف إمكاناتهم، وتحديد أهدافهم، وإعداد خطط تطوير شخصية ومهنية، ومتابعة تقدمهم نحو تحقيقها.",
+        "Help individuals discover their potential, set goals, create development plans and track progress."
+      ]
+    ],
+    [
+      [
+        "إعداد وتطوير القيادات",
+        "Leadership development"
+      ],
+      [
+        "مسارات قيادية متدرجة تبدأ بقيادة الذات، وتمتد إلى القيادة التنفيذية والاستراتيجية، لإعداد قيادات قادرة على صناعة المستقبل.",
+        "Progressive leadership pathways from self-leadership to executive and strategic leadership."
+      ]
+    ],
+    [
+      [
+        "التطوير والتوسع الدولي",
+        "Global development"
+      ],
+      [
+        "تطوير المنتجات المعرفية والتدريبية، وبناء الشراكات الدولية، والعمل على نقل الخبرات الوطنية إلى الأسواق الإقليمية والعالمية.",
+        "Develop knowledge products, international partnerships and take national expertise to regional and global markets."
+      ]
+    ]
+  ],
+  "consult": [
+    [
+      [
+        "التخطيط",
+        "Planning"
+      ],
+      [
+        "إعداد الخطط الاستراتيجية والتشغيلية",
+        "Strategic and operational planning"
+      ]
+    ],
+    [
+      [
+        "التطوير التنظيمي",
+        "Organization"
+      ],
+      [
+        "تأسيس الإدارات والأقسام وإعادة الهيكلة",
+        "Department establishment and restructuring"
+      ]
+    ],
+    [
+      [
+        "العمليات",
+        "Processes"
+      ],
+      [
+        "إعادة هندسة الإجراءات والعمليات",
+        "Process and procedure reengineering"
+      ]
+    ],
+    [
+      [
+        "الأداء",
+        "Performance"
+      ],
+      [
+        "بناء مؤشرات الأداء وتقييم الأداء المؤسسي",
+        "KPI development and assessment"
+      ]
+    ],
+    [
+      [
+        "الموارد البشرية",
+        "Human resources"
+      ],
+      [
+        "إعداد الأوصاف الوظيفية وخطط تطوير الموظفين",
+        "Job descriptions and employee development plans"
+      ]
+    ],
+    [
+      [
+        "التدريب",
+        "Training"
+      ],
+      [
+        "تحليل الاحتياجات التدريبية وتصميم البرامج",
+        "Training needs analysis and program design"
+      ]
+    ],
+    [
+      [
+        "الحوكمة",
+        "Governance"
+      ],
+      [
+        "تطوير منظومات الحوكمة المؤسسية",
+        "Institutional governance systems"
+      ]
+    ],
+    [
+      [
+        "الإنتاجية",
+        "Productivity"
+      ],
+      [
+        "رفع الإنتاجية وتحسين كفاءة الموارد",
+        "Productivity and resource efficiency"
+      ]
+    ],
+    [
+      [
+        "التقييم",
+        "Evaluation"
+      ],
+      [
+        "قياس أثر التدريب والتطوير",
+        "Training and development impact evaluation"
+      ]
+    ]
+  ],
+  "method": [
+    [
+      [
+        "التشخيص",
+        "Diagnosis"
+      ],
+      [
+        "دراسة الوضع الراهن وتحديد الاحتياجات والتحديات.",
+        "Assess the current situation, needs and challenges."
+      ]
+    ],
+    [
+      [
+        "التصميم",
+        "Design"
+      ],
+      [
+        "تصميم الحلول والبرامج المناسبة.",
+        "Design suitable solutions and programs."
+      ]
+    ],
+    [
+      [
+        "التنفيذ",
+        "Delivery"
+      ],
+      [
+        "تطبيق الحلول باستخدام منهجيات عملية وتفاعلية.",
+        "Apply practical and interactive methods."
+      ]
+    ],
+    [
+      [
+        "التقييم",
+        "Evaluation"
+      ],
+      [
+        "قياس النتائج ومدى تحقق الأهداف.",
+        "Measure outcomes against objectives."
+      ]
+    ],
+    [
+      [
+        "الاستدامة",
+        "Sustainability"
+      ],
+      [
+        "المتابعة والتحسين المستمر لضمان استدامة الأثر.",
+        "Follow up and continually improve to sustain impact."
+      ]
+    ]
+  ],
+  "categories": [
+    [
+      "القيادة والإدارة",
+      "Leadership & management"
+    ],
+    [
+      "التخطيط الاستراتيجي",
+      "Strategic planning"
+    ],
+    [
+      "التميز الحكومي",
+      "Government excellence"
+    ],
+    [
+      "الإنتاجية والأداء",
+      "Productivity & performance"
+    ],
+    [
+      "الذكاء الاصطناعي",
+      "Artificial intelligence"
+    ],
+    [
+      "المهارات الشخصية",
+      "Personal skills"
+    ],
+    [
+      "إدارة الأعمال",
+      "Business management"
+    ],
+    [
+      "التطوير المؤسسي",
+      "Organizational development"
+    ]
+  ],
+  "programs": [
+    {
+      "id": 0,
+      "title": [
+        "قادة التحول الحكومي 2030",
+        "Government Transformation Leaders 2030"
+      ],
+      "aud": 0,
+      "cat": 0,
+      "lang": 0,
+      "format": 0,
+      "month": 1,
+      "day": 3
+    },
+    {
+      "id": 1,
+      "title": [
+        "هندسة الإنتاجية الحكومية",
+        "Government Productivity Engineering"
+      ],
+      "aud": 0,
+      "cat": 3,
+      "lang": 1,
+      "format": 1,
+      "month": 2,
+      "day": 3
+    },
+    {
+      "id": 2,
+      "title": [
+        "التكامل المؤسسي بين الجهات الحكومية",
+        "Cross-Government Institutional Integration"
+      ],
+      "aud": 0,
+      "cat": 2,
+      "lang": 0,
+      "format": 2,
+      "month": 3,
+      "day": 3
+    },
+    {
+      "id": 3,
+      "title": [
+        "إعداد القوى العاملة للمستقبل",
+        "Future-Ready Workforce"
+      ],
+      "aud": 0,
+      "cat": 2,
+      "lang": 1,
+      "format": 0,
+      "month": 4,
+      "day": 3
+    },
+    {
+      "id": 4,
+      "title": [
+        "الإدارة الحكومية الرشيقة",
+        "Agile Government Management"
+      ],
+      "aud": 0,
+      "cat": 2,
+      "lang": 0,
+      "format": 1,
+      "month": 5,
+      "day": 3
+    },
+    {
+      "id": 5,
+      "title": [
+        "من التخطيط الاستراتيجي إلى التنفيذ",
+        "From Strategy to Execution"
+      ],
+      "aud": 0,
+      "cat": 1,
+      "lang": 1,
+      "format": 2,
+      "month": 6,
+      "day": 3
+    },
+    {
+      "id": 6,
+      "title": [
+        "بناء الإدارات الحكومية عالية الأداء",
+        "Building High-Performance Government Departments"
+      ],
+      "aud": 0,
+      "cat": 2,
+      "lang": 0,
+      "format": 0,
+      "month": 7,
+      "day": 3
+    },
+    {
+      "id": 7,
+      "title": [
+        "هندسة الإجراءات والخدمات الحكومية",
+        "Government Process and Service Reengineering"
+      ],
+      "aud": 0,
+      "cat": 7,
+      "lang": 1,
+      "format": 1,
+      "month": 8,
+      "day": 3
+    },
+    {
+      "id": 8,
+      "title": [
+        "قياس الأداء والأثر المؤسسي",
+        "Institutional Performance and Impact Measurement"
+      ],
+      "aud": 0,
+      "cat": 3,
+      "lang": 0,
+      "format": 2,
+      "month": 9,
+      "day": 3
+    },
+    {
+      "id": 9,
+      "title": [
+        "المدير الحكومي المنجز",
+        "The High-Impact Government Manager"
+      ],
+      "aud": 0,
+      "cat": 0,
+      "lang": 1,
+      "format": 0,
+      "month": 10,
+      "day": 3
+    },
+    {
+      "id": 10,
+      "title": [
+        "إدارة الموارد ورفع كفاءة الإنفاق",
+        "Resource Management and Spending Efficiency"
+      ],
+      "aud": 0,
+      "cat": 3,
+      "lang": 0,
+      "format": 1,
+      "month": 11,
+      "day": 3
+    },
+    {
+      "id": 11,
+      "title": [
+        "التخطيط الحكومي المتكامل",
+        "Integrated Government Planning"
+      ],
+      "aud": 0,
+      "cat": 1,
+      "lang": 1,
+      "format": 2,
+      "month": 12,
+      "day": 3
+    },
+    {
+      "id": 12,
+      "title": [
+        "القيادة التنفيذية",
+        "Executive Leadership"
+      ],
+      "aud": 1,
+      "cat": 0,
+      "lang": 0,
+      "format": 0,
+      "month": 1,
+      "day": 9
+    },
+    {
+      "id": 13,
+      "title": [
+        "الإدارة الاستراتيجية للأعمال",
+        "Strategic Business Management"
+      ],
+      "aud": 1,
+      "cat": 1,
+      "lang": 1,
+      "format": 1,
+      "month": 2,
+      "day": 9
+    },
+    {
+      "id": 14,
+      "title": [
+        "المدير عالي الأداء",
+        "High-Performance Manager"
+      ],
+      "aud": 1,
+      "cat": 0,
+      "lang": 0,
+      "format": 2,
+      "month": 3,
+      "day": 9
+    },
+    {
+      "id": 15,
+      "title": [
+        "هندسة الإنتاجية",
+        "Productivity Engineering"
+      ],
+      "aud": 1,
+      "cat": 3,
+      "lang": 1,
+      "format": 0,
+      "month": 4,
+      "day": 9
+    },
+    {
+      "id": 16,
+      "title": [
+        "إدارة المشاريع ببساطة ووضوح",
+        "Practical Project Management"
+      ],
+      "aud": 1,
+      "cat": 6,
+      "lang": 0,
+      "format": 1,
+      "month": 5,
+      "day": 9
+    },
+    {
+      "id": 17,
+      "title": [
+        "إدارة التغيير المؤسسي",
+        "Organizational Change Management"
+      ],
+      "aud": 1,
+      "cat": 7,
+      "lang": 1,
+      "format": 2,
+      "month": 6,
+      "day": 9
+    },
+    {
+      "id": 18,
+      "title": [
+        "إدارة المواهب والكفاءات",
+        "Talent and Competency Management"
+      ],
+      "aud": 1,
+      "cat": 6,
+      "lang": 0,
+      "format": 0,
+      "month": 7,
+      "day": 9
+    },
+    {
+      "id": 19,
+      "title": [
+        "بناء فرق العمل عالية الأداء",
+        "High-Performance Teams"
+      ],
+      "aud": 1,
+      "cat": 0,
+      "lang": 1,
+      "format": 1,
+      "month": 8,
+      "day": 9
+    },
+    {
+      "id": 20,
+      "title": [
+        "الابتكار في الأعمال",
+        "Business Innovation"
+      ],
+      "aud": 1,
+      "cat": 6,
+      "lang": 0,
+      "format": 2,
+      "month": 9,
+      "day": 9
+    },
+    {
+      "id": 21,
+      "title": [
+        "التفاوض وإدارة العلاقات",
+        "Negotiation and Relationship Management"
+      ],
+      "aud": 1,
+      "cat": 5,
+      "lang": 1,
+      "format": 0,
+      "month": 10,
+      "day": 9
+    },
+    {
+      "id": 22,
+      "title": [
+        "إدارة الوقت والأولويات",
+        "Time and Priority Management"
+      ],
+      "aud": 1,
+      "cat": 5,
+      "lang": 0,
+      "format": 1,
+      "month": 11,
+      "day": 9
+    },
+    {
+      "id": 23,
+      "title": [
+        "الذكاء الاصطناعي في بيئة الأعمال",
+        "AI in the Workplace"
+      ],
+      "aud": 1,
+      "cat": 4,
+      "lang": 1,
+      "format": 2,
+      "month": 12,
+      "day": 9
+    },
+    {
+      "id": 24,
+      "title": [
+        "تجربة العملاء",
+        "Customer Experience"
+      ],
+      "aud": 1,
+      "cat": 6,
+      "lang": 0,
+      "format": 0,
+      "month": 1,
+      "day": 15
+    },
+    {
+      "id": 25,
+      "title": [
+        "إدارة الأداء والنتائج",
+        "Performance and Results Management"
+      ],
+      "aud": 1,
+      "cat": 3,
+      "lang": 1,
+      "format": 1,
+      "month": 2,
+      "day": 15
+    },
+    {
+      "id": 26,
+      "title": [
+        "إدارة الشركات العائلية",
+        "Family Business Management"
+      ],
+      "aud": 1,
+      "cat": 6,
+      "lang": 0,
+      "format": 2,
+      "month": 3,
+      "day": 15
+    },
+    {
+      "id": 27,
+      "title": [
+        "منهج حياة",
+        "Life by Design"
+      ],
+      "aud": 2,
+      "cat": 5,
+      "lang": 1,
+      "format": 0,
+      "month": 4,
+      "day": 15
+    },
+    {
+      "id": 28,
+      "title": [
+        "كيف تخطط لحياتك وتحقق أهدافك؟",
+        "Designing Your Life and Achieving Your Goals"
+      ],
+      "aud": 2,
+      "cat": 5,
+      "lang": 0,
+      "format": 1,
+      "month": 5,
+      "day": 15
+    },
+    {
+      "id": 29,
+      "title": [
+        "صناعة المستقبل الشخصي",
+        "Creating Your Personal Future"
+      ],
+      "aud": 2,
+      "cat": 5,
+      "lang": 1,
+      "format": 2,
+      "month": 6,
+      "day": 15
+    },
+    {
+      "id": 30,
+      "title": [
+        "فن اتخاذ القرار",
+        "The Art of Decision-Making"
+      ],
+      "aud": 2,
+      "cat": 5,
+      "lang": 0,
+      "format": 0,
+      "month": 7,
+      "day": 15
+    },
+    {
+      "id": 31,
+      "title": [
+        "الذكاء العاطفي والاجتماعي",
+        "Emotional and Social Intelligence"
+      ],
+      "aud": 2,
+      "cat": 5,
+      "lang": 1,
+      "format": 1,
+      "month": 8,
+      "day": 15
+    },
+    {
+      "id": 32,
+      "title": [
+        "إدارة الضغوط والأولويات",
+        "Stress and Priority Management"
+      ],
+      "aud": 2,
+      "cat": 5,
+      "lang": 0,
+      "format": 2,
+      "month": 9,
+      "day": 15
+    },
+    {
+      "id": 33,
+      "title": [
+        "التفكير الاستراتيجي",
+        "Strategic Thinking"
+      ],
+      "aud": 2,
+      "cat": 1,
+      "lang": 1,
+      "format": 0,
+      "month": 10,
+      "day": 15
+    },
+    {
+      "id": 34,
+      "title": [
+        "مهارات القيادة الشخصية",
+        "Personal Leadership"
+      ],
+      "aud": 2,
+      "cat": 0,
+      "lang": 0,
+      "format": 1,
+      "month": 11,
+      "day": 15
+    },
+    {
+      "id": 35,
+      "title": [
+        "الثقة بالنفس والتأثير",
+        "Self-Confidence and Influence"
+      ],
+      "aud": 2,
+      "cat": 5,
+      "lang": 1,
+      "format": 2,
+      "month": 12,
+      "day": 15
+    },
+    {
+      "id": 36,
+      "title": [
+        "مهارات التواصل الفعال",
+        "Effective Communication"
+      ],
+      "aud": 2,
+      "cat": 5,
+      "lang": 0,
+      "format": 0,
+      "month": 1,
+      "day": 21
+    },
+    {
+      "id": 37,
+      "title": [
+        "الانتقال المهني الناجح",
+        "Successful Career Transition"
+      ],
+      "aud": 2,
+      "cat": 5,
+      "lang": 1,
+      "format": 1,
+      "month": 2,
+      "day": 21
+    },
+    {
+      "id": 38,
+      "title": [
+        "التخطيط المالي الشخصي الأساسي",
+        "Personal Financial Planning"
+      ],
+      "aud": 2,
+      "cat": 6,
+      "lang": 0,
+      "format": 2,
+      "month": 3,
+      "day": 21
+    },
+    {
+      "id": 39,
+      "title": [
+        "كيف تصبح شخصًا منتجًا؟",
+        "Becoming a Productive Individual"
+      ],
+      "aud": 2,
+      "cat": 3,
+      "lang": 1,
+      "format": 0,
+      "month": 4,
+      "day": 21
+    },
+    {
+      "id": 40,
+      "title": [
+        "التوازن بين الحياة والعمل",
+        "Work-Life Balance"
+      ],
+      "aud": 2,
+      "cat": 5,
+      "lang": 0,
+      "format": 1,
+      "month": 5,
+      "day": 21
+    }
+  ],
+  "levels": [
+    [
+      [
+        "قيادة الذات",
+        "Self-leadership"
+      ],
+      [
+        "الشباب والموظفون",
+        "Youth and employees"
+      ],
+      [
+        "5 أيام",
+        "5 days"
+      ],
+      [
+        "الذكاء العاطفي وإدارة الأولويات",
+        "Emotional intelligence and priorities"
+      ]
+    ],
+    [
+      [
+        "قيادة فرق العمل",
+        "Team leadership"
+      ],
+      [
+        "المشرفون ورؤساء الفرق",
+        "Supervisors and team leads"
+      ],
+      [
+        "شهر",
+        "1 month"
+      ],
+      [
+        "بناء الفرق والتواصل",
+        "Team building and communication"
+      ]
+    ],
+    [
+      [
+        "قيادة الإدارات",
+        "Department leadership"
+      ],
+      [
+        "رؤساء الأقسام",
+        "Department heads"
+      ],
+      [
+        "3 أشهر",
+        "3 months"
+      ],
+      [
+        "التخطيط وقياس الأداء",
+        "Planning and performance measurement"
+      ]
+    ],
+    [
+      [
+        "القيادة التنفيذية",
+        "Executive leadership"
+      ],
+      [
+        "المديرون التنفيذيون",
+        "Executive directors"
+      ],
+      [
+        "6 أشهر",
+        "6 months"
+      ],
+      [
+        "الحوكمة وإدارة التغيير",
+        "Governance and change management"
+      ]
+    ],
+    [
+      [
+        "القيادة الاستراتيجية",
+        "Strategic leadership"
+      ],
+      [
+        "القيادات العليا",
+        "Senior leaders"
+      ],
+      [
+        "6–9 أشهر",
+        "6–9 months"
+      ],
+      [
+        "التفكير الاستراتيجي وقيادة المستقبل",
+        "Strategic thinking and future leadership"
+      ]
+    ]
+  ],
+  "journey": [
+    [
+      "التشخيص الشخصي",
+      "Personal diagnosis"
+    ],
+    [
+      "اكتشاف الإمكانات",
+      "Discover potential"
+    ],
+    [
+      "تحديد الرؤية والأهداف",
+      "Define vision and goals"
+    ],
+    [
+      "تصميم خطة التطوير الفردية",
+      "Design an individual development plan"
+    ],
+    [
+      "التدريب والإرشاد والمتابعة",
+      "Coaching and follow-up"
+    ],
+    [
+      "قياس التحول والإنجاز",
+      "Measure transformation and achievement"
+    ]
+  ],
+  "packages": [
+    [
+      [
+        "اكتشف ذاتك",
+        "Discover yourself"
+      ],
+      [
+        "جلسة تشخيص وتقرير تطويري",
+        "Diagnostic session and development report"
+      ]
+    ],
+    [
+      [
+        "ارسم طريقك",
+        "Chart your path"
+      ],
+      [
+        "تشخيص وإعداد خطة تطوير شخصية",
+        "Diagnosis and personal development plan"
+      ]
+    ],
+    [
+      [
+        "نقطة تحولي",
+        "My Turning Point"
+      ],
+      [
+        "خطة تطوير وست جلسات متابعة",
+        "Development plan and six follow-up sessions"
+      ]
+    ],
+    [
+      [
+        "رحلة التحول",
+        "Transformation journey"
+      ],
+      [
+        "برنامج تطوير متكامل لمدة ثلاثة أشهر",
+        "Integrated three-month development program"
+      ]
+    ],
+    [
+      [
+        "القائد القادم",
+        "The next leader"
+      ],
+      [
+        "تطوير قيادي فردي لمدة ستة أشهر",
+        "Six-month individual leadership development"
+      ]
+    ]
+  ],
+  "initiatives": [
+    [
+      [
+        "مختبر التكامل الحكومي",
+        "Government Integration Lab"
+      ],
+      [
+        "تعزيز التنسيق والعمل المشترك بين الجهات",
+        "Promote cross-entity coordination and collaboration"
+      ],
+      0
+    ],
+    [
+      [
+        "قادة التحول 2030",
+        "Transformation Leaders 2030"
+      ],
+      [
+        "إعداد وتطوير القيادات الحكومية",
+        "Develop government leaders"
+      ],
+      0
+    ],
+    [
+      [
+        "مؤشر الإنتاجية المؤسسية",
+        "Institutional Productivity Index"
+      ],
+      [
+        "تطوير أدوات تشخيص وقياس الأداء",
+        "Develop diagnostic and performance measurement tools"
+      ],
+      1
+    ],
+    [
+      [
+        "90 يومًا نحو الإنتاجية",
+        "90 days to productivity"
+      ],
+      [
+        "تحسين الممارسات التشغيلية",
+        "Improve operational practices"
+      ],
+      1
+    ],
+    [
+      [
+        "لكل إنسان نقطة تحول",
+        "Every person has a turning point"
+      ],
+      [
+        "التطوير الشخصي والمهني للأفراد",
+        "Personal and professional development"
+      ],
+      2
+    ],
+    [
+      [
+        "أكاديمية القائد القادم",
+        "Next Leader Academy"
+      ],
+      [
+        "إعداد الصف الثاني من القيادات",
+        "Prepare the next generation of leaders"
+      ],
+      1
+    ],
+    [
+      [
+        "منهج حياة العالمي",
+        "Life by Design Global"
+      ],
+      [
+        "نشر منهجية التطوير الشخصي دوليًا",
+        "Spread personal development methodology internationally"
+      ],
+      2
+    ],
+    [
+      [
+        "قصص نجاح قطرية",
+        "Qatari Success Stories"
+      ],
+      [
+        "توظيف التجارب الوطنية في التدريب",
+        "Use national experience in training"
+      ],
+      0
+    ],
+    [
+      [
+        "لقاءات نقطة تحول",
+        "Turning Point Meetups"
+      ],
+      [
+        "بناء مجتمع مهني ومعرفي",
+        "Build a professional knowledge community"
+      ],
+      2
+    ],
+    [
+      [
+        "مكتبة نقطة تحول",
+        "Turning Point Library"
+      ],
+      [
+        "إنتاج الكتب والأدلة المعرفية",
+        "Produce books and knowledge guides"
+      ],
+      2
+    ],
+    [
+      [
+        "منصة نقطة تحول الرقمية",
+        "Turning Point Digital Platform"
+      ],
+      [
+        "إتاحة التعلم والتطوير عن بعد",
+        "Enable remote learning and development"
+      ],
+      2
+    ],
+    [
+      [
+        "إعداد خبراء نقطة تحول",
+        "Turning Point Experts Development"
+      ],
+      [
+        "بناء شبكة من المدربين والمستشارين",
+        "Build a network of trainers and consultants"
+      ],
+      1
+    ]
+  ],
+  "founder": [
+    [
+      "المهندس إبراهيم محمد السادة",
+      "Eng. Ibrahim Mohammed Al-Sada"
+    ],
+    [
+      "المؤسس – خبير التحول الاستراتيجي والإنتاجية وتطوير القيادات",
+      "Founder – Strategic Transformation, Productivity & Leadership Expert"
+    ],
+    [
+      "يتمتع المهندس إبراهيم محمد السادة بخبرة مهنية وتنفيذية تزيد على ثلاثة وثلاثين عامًا، اكتسب خلالها خبرات متخصصة في التخطيط الاستراتيجي، والتطوير المؤسسي، وإدارة المشاريع، وتأسيس الإدارات، وإعادة هندسة العمليات، وتحسين الأداء والإنتاجية.",
+      "Eng. Ibrahim Mohammed Al-Sada has more than 33 years of professional and executive experience in strategic planning, institutional development, project management, department establishment, process reengineering, performance and productivity improvement."
+    ],
+    [
+      "ويستند في منهجيته التدريبية والاستشارية إلى تجاربه العملية، وإيمانه بأهمية تحويل المعرفة إلى ممارسات، وتحويل التخطيط إلى إنجازات، وتمكين الأفراد والمؤسسات من تحقيق إمكاناتهم.",
+      "His training and consulting methodology draws on practical experience and the conviction that knowledge must become practice, planning must become achievement, and people and institutions must realize their potential."
+    ],
+    [
+      "التحول الاستراتيجي، هندسة الإدارة، هندسة الإنتاجية، التخطيط الشخصي والمؤسسي، تطوير القيادات، التكامل المؤسسي، إدارة المشاريع، وقياس الأداء.",
+      "Strategic transformation, management engineering, productivity engineering, personal and institutional planning, leadership development, institutional integration, project management and performance measurement."
+    ]
+  ],
+  "books": [
+    [
+      "منهج حياة",
+      "Life by Design"
+    ],
+    [
+      "المدير المنجز",
+      "The High-Impact Manager"
+    ],
+    [
+      "هندسة الإدارة",
+      "Management Engineering"
+    ],
+    [
+      "من الاستراتيجية إلى الإنجاز",
+      "From Strategy to Achievement"
+    ],
+    [
+      "هندسة الإنتاجية",
+      "Productivity Engineering"
+    ],
+    [
+      "الإدارة ببساطة ووضوح",
+      "Management Made Simple"
+    ],
+    [
+      "التكامل المؤسسي",
+      "Institutional Integration"
+    ]
+  ],
+  "partners": [
+    [
+      "الجهات الحكومية",
+      "Government entities"
+    ],
+    [
+      "القطاع الخاص",
+      "Private sector"
+    ],
+    [
+      "الجامعات",
+      "Universities"
+    ],
+    [
+      "المؤسسات التدريبية",
+      "Training institutions"
+    ],
+    [
+      "الشركاء الدوليون",
+      "International partners"
+    ],
+    [
+      "المؤسسات المجتمعية",
+      "Community institutions"
+    ]
+  ],
+  "contact": [
+    [
+      "طلب برنامج تدريبي",
+      "Training program"
+    ],
+    [
+      "طلب استشارة مؤسسية",
+      "Institutional consulting"
+    ],
+    [
+      "طلب تطوير شخصي",
+      "Personal development"
+    ],
+    [
+      "الالتحاق ببرنامج قيادي",
+      "Leadership program"
+    ],
+    [
+      "طلب شراكة وتعاون",
+      "Partnership and collaboration"
+    ],
+    [
+      "الانضمام إلى شبكة الخبراء",
+      "Join experts network"
+    ],
+    [
+      "استفسارات أخرى",
+      "Other enquiries"
+    ]
+  ],
+  "headings": [
+    [
+      "من الإمكانات إلى الإنجازات",
+      "From Potential to Performance"
+    ],
+    [
+      "نبذة عن نقطة تحول",
+      "About Turning Point"
+    ],
+    [
+      "حلول متكاملة تصنع الفرق",
+      "Integrated solutions that make a difference"
+    ],
+    [
+      "تعلم اليوم لتصنع مستقبل الغد",
+      "Learn today. Shape tomorrow."
+    ],
+    [
+      "نصنع قادة اليوم والمستقبل",
+      "Developing the leaders of today and tomorrow"
+    ],
+    [
+      "لكل إنسان نقطة تحول",
+      "Every person has a turning point"
+    ],
+    [
+      "من الأفكار إلى صناعة الأثر",
+      "From ideas to impact"
+    ],
+    [
+      "خبرات تصنع التحول",
+      "Expertise that shapes transformation"
+    ],
+    [
+      "شراكات من أجل أثر مستدام",
+      "Partnerships for sustainable impact"
+    ],
+    [
+      "المعرفة بداية كل تحول",
+      "Knowledge begins every transformation"
+    ],
+    [
+      "رحلتك نحو التحول تبدأ من هنا",
+      "Your transformation starts here"
+    ]
+  ],
+  "descs": [
+    [
+      "حلول تدريبية واستشارية وتطويرية متكاملة، تنطلق من واقع احتياجاتكم وتصنع مسارات جديدة نحو التميز والإنجاز.",
+      "Integrated training, consulting and development solutions, grounded in your real needs and creating new pathways to excellence and achievement."
+    ],
+    [
+      "نقطة تحول للأفراد والمؤسسات، بيت خبرة قطري متخصص في تقديم الحلول التدريبية والاستشارية والتطويرية، يسعى إلى تمكين الأفراد والقيادات والمؤسسات من اكتشاف إمكاناتهم، وتطوير قدراتهم، وتحويل طموحاتهم إلى إنجازات ملموسة ومستدامة.",
+      "Turning Point for Individuals & Institutions is a Qatari center of expertise specializing in training, consulting and development solutions, helping individuals, leaders and institutions discover their potential, develop capabilities and turn ambitions into tangible, sustainable achievements."
+    ],
+    [
+      "نعمل على تطوير منظومة متكاملة من الخدمات التي تستجيب لاحتياجات المؤسسات الحكومية والخاصة والأفراد، من خلال سبعة قطاعات تخصصية تجمع بين المعرفة والخبرة والتطبيق.",
+      "Seven specialist sectors bring together knowledge, experience and application to meet government, business and individual needs."
+    ],
+    [
+      "نعمل على تصميم برامج تدريبية متخصصة تستند إلى احتياجات سوق العمل ومتطلبات التطوير المؤسسي والمهني، وتجمع بين المعرفة والتطبيق العملي.",
+      "Specialized programs based on labor market and professional development needs, combining knowledge with practical application."
+    ],
+    [
+      "تقوم فكرة أكاديمية نقطة تحول على بناء مسارات قيادية متكاملة ومتدرجة، تستهدف تطوير الجدارات القيادية وتمكين القيادات من مواجهة التحديات وصناعة التغيير وتحقيق النتائج.",
+      "Integrated progressive leadership pathways develop capabilities to face challenges, drive change and achieve results."
+    ],
+    [
+      "قد يمتلك الإنسان الكثير من القدرات والإمكانات، لكنه يحتاج إلى رؤية واضحة، وخطة مدروسة، ومنهجية تساعده على تحويل طموحاته إلى واقع.",
+      "Potential needs a clear vision, a considered plan and an approach that turns ambition into reality."
+    ],
+    [
+      "نسعى إلى تطوير مبادرات نوعية تسهم في بناء القدرات البشرية وتعزيز الإنتاجية والتميز المؤسسي ونشر ثقافة التحول المستدام.",
+      "We seek to develop initiatives that build human capabilities, productivity, institutional excellence and sustainable transformation."
+    ],
+    [
+      "المؤسس – خبير التحول الاستراتيجي والإنتاجية وتطوير القيادات",
+      "Founder – Strategic Transformation, Productivity & Leadership Expert"
+    ],
+    [
+      "نؤمن بأن بناء الشراكات الفاعلة يمثل أحد أهم مرتكزات النجاح والاستدامة، ونسعى إلى التعاون مع المؤسسات الحكومية والخاصة والأكاديمية والمهنية، محليًا وإقليميًا ودوليًا، لتبادل الخبرات وتطوير الحلول المبتكرة.",
+      "Effective partnerships sustain success through shared expertise and innovative solutions locally, regionally and internationally."
+    ],
+    [
+      "مساحة معرفية متخصصة تهدف إلى نشر ثقافة التطوير والقيادة والإنتاجية، وإتاحة المحتوى المهني والمعرفي للأفراد والمؤسسات.",
+      "A dedicated knowledge space for leadership, development and productivity for individuals and institutions."
+    ],
+    [
+      "سواء كنت فردًا يسعى إلى تطوير ذاته، أو قائدًا يطمح إلى تعزيز قدراته، أو مؤسسة تبحث عن حلول تطويرية متكاملة، فإننا نتطلع إلى التعرف على احتياجاتك والعمل معك على بناء مسار نحو التميز والإنجاز.",
+      "Whether you are an individual, a leader or an organization, we look forward to understanding your needs and building a path to achievement."
+    ]
+  ],
+  "government": [
+    "يأخذ مركز نقطة تحول للأفراد والمؤسسات في تصميم وتنفيذ برامجه التدريبية الموجهة للوزارات والجهات الحكومية بعين الاعتبار توجهات استراتيجية التنمية الوطنية الثالثة لدولة قطر 2024–2030، ولا سيما ما يتعلق بإعداد قوى عاملة جاهزة للمستقبل، ورفع إنتاجية القوى العاملة، وتعزيز التميز الحكومي والتكامل والتنسيق بين الجهات الحكومية. ويرتكز المركز في تقديم هذه البرامج على الخبرات الوطنية والتجارب الإدارية والتنفيذية العملية، بما يسهم في تحويل المعرفة إلى ممارسات مؤسسية، ورفع كفاءة استخدام الموارد، وتحسين جودة الخدمات، وتطوير الأداء الحكومي، وإعداد قيادات قادرة على تحقيق المستهدفات الوطنية وقياس أثرها.",
+    "Our proposed government programs consider Qatar’s Third National Development Strategy (2024–2030), including a future-ready workforce, labor productivity, government excellence and coordination across public entities."
+  ],
+  "lab": [
+    "من أهم المشاريع التي يمكن أن يتميز بها المركز، وهو ليس دورة تدريبية تقليدية، وإنما مختبر عمل يجمع موظفين وقيادات من جهات أو إدارات ذات اختصاصات مترابطة.",
+    "A proposed working lab for employees and leaders from entities with interconnected responsibilities, rather than a traditional training course."
+  ],
+  "life": [
+    "برنامج يسعى إلى مساعدة الأفراد على إعادة ترتيب أولوياتهم، وتنظيم حياتهم، وتحديد أهدافهم، وتحقيق التوازن بين حياتهم الشخصية والمهنية.",
+    "A program that helps individuals reorder priorities, organize their lives, set goals and balance personal and professional life."
+  ],
+  "aud": [
+    [
+      "الجهات الحكومية",
+      "Government"
+    ],
+    [
+      "القطاع الخاص",
+      "Private sector"
+    ],
+    [
+      "الأفراد",
+      "Individuals"
+    ]
+  ],
+  "formats": [
+    [
+      "حضوري",
+      "In person"
+    ],
+    [
+      "عن بعد",
+      "Online"
+    ],
+    [
+      "مدمج",
+      "Blended"
+    ]
+  ],
+  "languages": [
+    [
+      "العربية",
+      "Arabic"
+    ],
+    [
+      "الإنجليزية",
+      "English"
+    ]
+  ],
+  "articles": [
+    [
+      "كيف تبدأ رحلة التحول؟",
+      "How to begin your transformation?"
+    ],
+    [
+      "من التخطيط إلى الإنجاز",
+      "From planning to achievement"
+    ],
+    [
+      "قياس الأثر المؤسسي",
+      "Measuring institutional impact"
+    ]
+  ],
+  "faq": [
+    [
+      [
+        "ما هي نقطة تحول؟",
+        "What is Turning Point?"
+      ],
+      [
+        "بيت خبرة قطري للتدريب والاستشارات والتطوير.",
+        "A Qatari center for training, consulting and development."
+      ]
+    ],
+    [
+      [
+        "هل البرامج متاحة الآن؟",
+        "Are programs available now?"
+      ],
+      [
+        "المواعيد المعروضة تجريبية وتحتاج إلى اعتماد.",
+        "Displayed dates are illustrative and require approval."
+      ]
+    ],
+    [
+      [
+        "هل يمكن طلب برنامج خاص؟",
+        "Can I request a custom program?"
+      ],
+      [
+        "نعم، عبر نموذج طلب برنامج تدريبي.",
+        "Yes, through the training request form."
+      ]
+    ],
+    [
+      [
+        "ما مستويات القيادة؟",
+        "What are the leadership levels?"
+      ],
+      [
+        "خمسة مستويات تبدأ بقيادة الذات وتنتهي بالقيادة الاستراتيجية.",
+        "Five levels from self-leadership to strategic leadership."
+      ]
+    ],
+    [
+      [
+        "هل توجد أسعار للباقات؟",
+        "Are package prices available?"
+      ],
+      [
+        "تحدد بعد اعتماد الباقات وتقييم الاحتياج.",
+        "Prices require package approval and needs assessment."
+      ]
+    ],
+    [
+      [
+        "كيف أتواصل؟",
+        "How do I get in touch?"
+      ],
+      [
+        "يمكن تجربة نموذج التواصل، ولا يرسل بيانات فعلية.",
+        "Try the contact form; it does not transmit real enquiries."
+      ]
+    ]
+  ],
+  "personalIntro": [
+    "في نقطة تحول، نعمل على مساعدتك في اكتشاف ذاتك، وتحديد وجهتك، وبناء مسارك الشخصي والمهني، من خلال برامج تطويرية تتناسب مع أهدافك وتطلعاتك.",
+    "At Turning Point, we help you discover yourself, define your direction and build your personal and professional path through development programs suited to your goals and aspirations."
+  ],
+  "academyIntro": [
+    "تعتمد المسارات المقترحة على تقييم الجدارات القيادية، والتطبيقات العملية، ودراسات الحالة، والمشاريع التطويرية، وقياس التقدم والأثر.",
+    "The proposed pathways rely on leadership competency assessment, practical applications, case studies, development projects, and measurement of progress and impact."
+  ],
+  "categoryDescriptions": [
+    [
+      "القيادة التنفيذية، المدير المنجز، إدارة التغيير، بناء فرق العمل.",
+      "Executive leadership, the high-impact manager, change management, team building."
+    ],
+    [
+      "التفكير الاستراتيجي، التخطيط المتكامل، تنفيذ الاستراتيجيات.",
+      "Strategic thinking, integrated planning, strategy execution."
+    ],
+    [
+      "موظف المستقبل، التكامل الحكومي، تطوير الخدمات.",
+      "Future-ready employee, government integration, service development."
+    ],
+    [
+      "هندسة الإنتاجية، إدارة الأداء، كفاءة استخدام الموارد.",
+      "Productivity engineering, performance management, resource efficiency."
+    ],
+    [
+      "القيادة الرقمية، الذكاء الاصطناعي في بيئة العمل.",
+      "Digital leadership, AI in the workplace."
+    ],
+    [
+      "الذكاء العاطفي، التواصل، اتخاذ القرار، إدارة الأولويات.",
+      "Emotional intelligence, communication, decision-making, priority management."
+    ],
+    [
+      "إدارة المشاريع، إدارة المواهب، إدارة الشركات العائلية.",
+      "Project management, talent management, family business management."
+    ],
+    [
+      "الحوكمة، هندسة العمليات، إدارة التغيير المؤسسي.",
+      "Governance, process engineering, organizational change management."
+    ]
+  ]
+}

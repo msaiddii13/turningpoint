@@ -1,0 +1,1 @@
+export default function NotFound(){return <main style={{padding:'15vh 8vw',background:'#F6F4EF',minHeight:'100vh',color:'#092D49'}}><p style={{fontSize:72,margin:0}}>404</p><h1>الصفحة غير موجودة / Page not found</h1><a href="/ar">العودة للرئيسية / Return home</a></main>}
